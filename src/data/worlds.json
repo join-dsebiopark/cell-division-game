@@ -1,0 +1,37 @@
+[
+  {
+    "id": "world1",
+    "titleZh": "有絲細胞分裂",
+    "titleEn": "Mitotic Cell Division",
+    "descriptionZh": "從階段名稱到排序。",
+    "descriptionEn": "From stage names to sequence."
+  },
+  {
+    "id": "world2",
+    "titleZh": "減數細胞分裂",
+    "titleEn": "Meiotic Cell Division",
+    "descriptionZh": "從減數分裂到卡牌配對。",
+    "descriptionEn": "From meiosis to card linking."
+  },
+  {
+    "id": "world3",
+    "titleZh": "數量邏輯",
+    "titleEn": "Counting Logic",
+    "descriptionZh": "數算 DNA、染色體與姊妹染色單體。",
+    "descriptionEn": "Count DNA, chromosomes, and sister chromatids."
+  },
+  {
+    "id": "world4",
+    "titleZh": "生殖週期",
+    "titleEn": "Reproductive Cycle",
+    "descriptionZh": "把事件放回完整週期。",
+    "descriptionEn": "Place events on the full cycle."
+  },
+  {
+    "id": "world5",
+    "titleZh": "變異",
+    "titleEn": "Variation",
+    "descriptionZh": "理解減數分裂如何產生變異。",
+    "descriptionEn": "See how meiosis creates variation."
+  }
+]

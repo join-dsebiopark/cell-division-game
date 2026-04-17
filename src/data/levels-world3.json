@@ -1,0 +1,110 @@
+[
+  {
+    "id": "w3l1",
+    "worldId": "world3",
+    "titleZh": "數算染色體與姊妹染色單體",
+    "titleEn": "Count Chromosomes and Sister Chromatids",
+    "mode": "practice-generated",
+    "descriptionZh": "按圖像數算。",
+    "descriptionEn": "Count from the image."
+  },
+  {
+    "id": "w3l2",
+    "worldId": "world3",
+    "titleZh": "數算 DNA、染色體與姊妹染色單體",
+    "titleEn": "Count DNA, Chromosomes and Sister Chromatids",
+    "mode": "practice-generated",
+    "descriptionZh": "加入 DNA 數量。",
+    "descriptionEn": "Add DNA count."
+  },
+  {
+    "id": "w3l3",
+    "worldId": "world3",
+    "titleZh": "完整週期中的 DNA 數量",
+    "titleEn": "DNA in the Cell Cycle",
+    "mode": "practice-generated",
+    "descriptionZh": "觀察完整週期。",
+    "descriptionEn": "Read the full cycle."
+  },
+  {
+    "id": "w3l4",
+    "worldId": "world3",
+    "titleZh": "用 n 表示染色體與姊妹染色單體",
+    "titleEn": "Use n for Chromosomes and Sister Chromatids",
+    "mode": "practice-generated",
+    "descriptionZh": "用 n 表示數量。",
+    "descriptionEn": "Express counts with n."
+  },
+  {
+    "id": "w3l5",
+    "worldId": "world3",
+    "titleZh": "用 n 表示 DNA、染色體與姊妹染色單體",
+    "titleEn": "Use n for DNA, Chromosomes and Sister Chromatids",
+    "mode": "practice-generated",
+    "descriptionZh": "把 DNA 也納入。",
+    "descriptionEn": "Include DNA as well."
+  },
+  {
+    "id": "w3l6",
+    "worldId": "world3",
+    "titleZh": "完整有絲分裂週期中的數量",
+    "titleEn": "Counting Through Mitosis",
+    "mode": "practice-generated",
+    "descriptionZh": "由週期推回數量。",
+    "descriptionEn": "Count across mitosis."
+  },
+  {
+    "id": "w3l7",
+    "worldId": "world3",
+    "titleZh": "減數第一次分裂中的數量",
+    "titleEn": "Counting in Meiosis I",
+    "mode": "practice-generated",
+    "descriptionZh": "聚焦減 I。",
+    "descriptionEn": "Focus on meiosis I."
+  },
+  {
+    "id": "w3l8",
+    "worldId": "world3",
+    "titleZh": "減數分裂中的數量（一）",
+    "titleEn": "Counting in Meiosis",
+    "mode": "practice-generated",
+    "descriptionZh": "觀察減數分裂。",
+    "descriptionEn": "Count through meiosis."
+  },
+  {
+    "id": "w3l9",
+    "worldId": "world3",
+    "titleZh": "減數分裂中的數量（二）",
+    "titleEn": "Meiosis Counting Review",
+    "mode": "practice-generated",
+    "descriptionZh": "綜合練習。",
+    "descriptionEn": "Mixed practice."
+  },
+  {
+    "id": "w3l10",
+    "worldId": "world3",
+    "titleZh": "用 n 表示減數分裂中的數量（一）",
+    "titleEn": "Use n in Meiosis",
+    "mode": "practice-generated",
+    "descriptionZh": "用 n 表示減數分裂。",
+    "descriptionEn": "Express meiosis counts with n."
+  },
+  {
+    "id": "w3l11",
+    "worldId": "world3",
+    "titleZh": "用 n 表示減數分裂中的數量（二）",
+    "titleEn": "Meiosis with n Review",
+    "mode": "practice-generated",
+    "descriptionZh": "綜合練習。",
+    "descriptionEn": "Mixed practice with n."
+  },
+  {
+    "id": "w3l12",
+    "worldId": "world3",
+    "titleZh": "完整減數分裂週期中的數量",
+    "titleEn": "Counting Through Meiosis",
+    "mode": "practice-generated",
+    "descriptionZh": "由完整週期推回數量。",
+    "descriptionEn": "Count across the full cycle."
+  }
+]

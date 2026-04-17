@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w5l1",
+    "worldId": "world5",
+    "titleZh": "同源染色體與姊妹染色單體",
+    "titleEn": "Homologous Chromosomes and Sister Chromatids",
+    "mode": "world5-concept-pair",
+    "available": true,
+    "descriptionZh": "先分清兩個概念。",
+    "descriptionEn": "Separate the two core ideas."
+  },
+  {
+    "id": "w5l2",
+    "worldId": "world5",
+    "titleZh": "完整週期數算",
+    "titleEn": "Full Cycle Counting",
+    "mode": "world5-cycle-counting",
+    "available": true,
+    "descriptionZh": "由體細胞數到配子。",
+    "descriptionEn": "Count from somatic cell to gamete."
+  },
+  {
+    "id": "w5l3",
+    "worldId": "world5",
+    "titleZh": "受精恢復同源染色體對",
+    "titleEn": "Fertilization Restores Pairs",
+    "mode": "world5-fertilization",
+    "available": true,
+    "descriptionZh": "看受精如何重建配對。",
+    "descriptionEn": "See how fertilization rebuilds pairing."
+  },
+  {
+    "id": "w5l4",
+    "worldId": "world5",
+    "titleZh": "獨立分配",
+    "titleEn": "Independent Assortment",
+    "mode": "world5-independent-assortment",
+    "available": true,
+    "descriptionZh": "觀察排列如何改變結果。",
+    "descriptionEn": "See how arrangement changes outcomes."
+  },
+  {
+    "id": "w5l5",
+    "worldId": "world5",
+    "titleZh": "互換",
+    "titleEn": "Crossing Over",
+    "mode": "world5-crossing-over",
+    "available": true,
+    "descriptionZh": "只改變互換。",
+    "descriptionEn": "Change crossing over only."
+  },
+  {
+    "id": "w5l6",
+    "worldId": "world5",
+    "titleZh": "獨立分配與互換",
+    "titleEn": "Assortment and Crossing Over",
+    "mode": "world5-independent-assortment-crossing-over",
+    "available": true,
+    "descriptionZh": "把兩種來源放在一起看。",
+    "descriptionEn": "Combine both sources of variation."
+  }
+]

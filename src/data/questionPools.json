@@ -1,0 +1,161 @@
+{
+  "world1_basic_stages": [
+    "plant_interphase",
+    "plant_mitosis_prophase_n2",
+    "plant_mitosis_metaphase_n2",
+    "plant_mitosis_anaphase_n2",
+    "plant_telophase",
+    "plant_cytokinesis"
+  ],
+  "world1_meta_ana_telo_cyto": [
+    "plant_mitosis_metaphase_n2",
+    "plant_mitosis_anaphase_n2",
+    "plant_telophase",
+    "plant_cytokinesis"
+  ],
+  "world1_next_step_prompt_pool": [
+    "plant_interphase",
+    "plant_mitosis_prophase_n2",
+    "plant_mitosis_prophase_n3",
+    "plant_mitosis_prophase_n4",
+    "plant_mitosis_metaphase_n2",
+    "plant_mitosis_metaphase_n3",
+    "plant_mitosis_metaphase_n4",
+    "plant_mitosis_anaphase_n2",
+    "plant_mitosis_anaphase_n3",
+    "plant_mitosis_anaphase_n4",
+    "plant_telophase"
+  ],
+  "world1_next_step_choice_pool": [
+    "plant_interphase",
+    "plant_mitosis_prophase_n2",
+    "plant_mitosis_prophase_n3",
+    "plant_mitosis_prophase_n4",
+    "plant_mitosis_metaphase_n2",
+    "plant_mitosis_metaphase_n3",
+    "plant_mitosis_metaphase_n4",
+    "plant_mitosis_anaphase_n2",
+    "plant_mitosis_anaphase_n3",
+    "plant_mitosis_anaphase_n4",
+    "plant_telophase",
+    "plant_cytokinesis"
+  ],
+  "world1_cross_n_phase_targets": [
+    "prophase",
+    "metaphase",
+    "anaphase"
+  ],
+  
+  "world2_meiosisI_basic_stages": [
+    "plant_meiosisI_prophase_n2",
+    "plant_meiosisI_metaphase_n2",
+    "plant_meiosisI_anaphase_n2",
+    "plant_meiosisI_telophase",
+    "plant_meiosisI_cytokinesis"
+  ],
+  
+  "world2_meiosisII_basic_stages": [
+    "plant_meiosisII_prophase_n2",
+    "plant_meiosisII_metaphase_n2",
+    "plant_meiosisII_anaphase_n2",
+    "plant_meiosisII_telophase",
+    "plant_meiosisII_cytokinesis"
+  ],
+
+  "world2_ambiguity_prompt_pool": [
+    "plant_mitosis_prophase_n2",
+    "plant_mitosis_metaphase_n2",
+    "plant_mitosis_anaphase_n2",
+    "plant_mitosis_prophase_n3",
+    "plant_mitosis_metaphase_n3",
+    "plant_mitosis_anaphase_n3",
+    "plant_mitosis_prophase_n4",
+    "plant_mitosis_metaphase_n4",
+    "plant_mitosis_anaphase_n4",
+    "plant_telophase",
+    "plant_cytokinesis"
+  ],
+"world2_interpretation_prompt_pool": [
+  "plant_mitosis_prophase_n2",
+  "plant_mitosis_metaphase_n2",
+  "plant_mitosis_anaphase_n2",
+  "plant_mitosis_prophase_n3",
+  "plant_mitosis_metaphase_n3",
+  "plant_mitosis_anaphase_n3",
+  "plant_mitosis_prophase_n4",
+  "plant_mitosis_metaphase_n4",
+  "plant_mitosis_anaphase_n4",
+  "plant_meiosisI_prophase_n2",
+  "plant_meiosisI_metaphase_n2",
+  "plant_meiosisI_anaphase_n2",
+  "plant_meiosisI_prophase_n3",
+  "plant_meiosisI_metaphase_n3",
+  "plant_meiosisI_anaphase_n3",
+  "plant_meiosisI_prophase_n4",
+  "plant_meiosisI_metaphase_n4",
+  "plant_meiosisI_anaphase_n4",
+  "plant_meiosisII_prophase_n2",
+  "plant_meiosisII_metaphase_n2",
+  "plant_meiosisII_anaphase_n2",
+  "plant_meiosisII_prophase_n3",
+  "plant_meiosisII_metaphase_n3",
+  "plant_meiosisII_anaphase_n3",
+  "plant_meiosisII_prophase_n4",
+  "plant_meiosisII_metaphase_n4",
+  "plant_meiosisII_anaphase_n4"
+],
+
+"world2_next_step_prompt_pool": [
+  "plant_meiosisI_prophase_n2",
+  "plant_meiosisI_metaphase_n2",
+  "plant_meiosisI_anaphase_n2",
+  "plant_meiosisI_prophase_n3",
+  "plant_meiosisI_metaphase_n3",
+  "plant_meiosisI_anaphase_n3",
+  "plant_meiosisI_prophase_n4",
+  "plant_meiosisI_metaphase_n4",
+  "plant_meiosisI_anaphase_n4",
+
+  "plant_meiosisI_telophase",
+  "plant_meiosisI_cytokinesis",
+
+  "plant_meiosisII_prophase_n2",
+  "plant_meiosisII_metaphase_n2",
+  "plant_meiosisII_anaphase_n2",
+  "plant_meiosisII_prophase_n3",
+  "plant_meiosisII_metaphase_n3",
+  "plant_meiosisII_anaphase_n3",
+  "plant_meiosisII_prophase_n4",
+  "plant_meiosisII_metaphase_n4",
+  "plant_meiosisII_anaphase_n4",
+
+  "plant_meiosisII_telophase"
+],
+"world2_next_step_choice_pool": [
+  "plant_meiosisI_prophase_n2",
+  "plant_meiosisI_metaphase_n2",
+  "plant_meiosisI_anaphase_n2",
+  "plant_meiosisI_prophase_n3",
+  "plant_meiosisI_metaphase_n3",
+  "plant_meiosisI_anaphase_n3",
+  "plant_meiosisI_prophase_n4",
+  "plant_meiosisI_metaphase_n4",
+  "plant_meiosisI_anaphase_n4",
+
+  "plant_meiosisI_telophase",
+  "plant_meiosisI_cytokinesis",
+
+  "plant_meiosisII_prophase_n2",
+  "plant_meiosisII_metaphase_n2",
+  "plant_meiosisII_anaphase_n2",
+  "plant_meiosisII_prophase_n3",
+  "plant_meiosisII_metaphase_n3",
+  "plant_meiosisII_anaphase_n3",
+  "plant_meiosisII_prophase_n4",
+  "plant_meiosisII_metaphase_n4",
+  "plant_meiosisII_anaphase_n4",
+
+  "plant_meiosisII_telophase",
+  "plant_meiosisII_cytokinesis"
+]
+}

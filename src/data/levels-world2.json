@@ -1,0 +1,366 @@
+[
+  {
+    "id": "w2l1",
+    "titleZh": "辨認減數第一次分裂",
+    "titleEn": "Recognize Meiosis I",
+    "mode": "image-match-set",
+    "questions": [
+      {
+        "id": "q1",
+        "questionZh": "哪一張圖顯示減數第一次分裂前期？",
+        "questionEn": "Which image shows prophase I?",
+        "correctAnswer": "plant_meiosisI_prophase_n2",
+        "distractorPool": "world2_meiosisI_basic_stages"
+      },
+      {
+        "id": "q2",
+        "questionZh": "哪一張圖顯示減數第一次分裂中期？",
+        "questionEn": "Which image shows metaphase I?",
+        "correctAnswer": "plant_meiosisI_metaphase_n2",
+        "distractorPool": "world2_meiosisI_basic_stages"
+      },
+      {
+        "id": "q3",
+        "questionZh": "哪一張圖顯示減數第一次分裂後期？",
+        "questionEn": "Which image shows anaphase I?",
+        "correctAnswer": "plant_meiosisI_anaphase_n2",
+        "distractorPool": "world2_meiosisI_basic_stages"
+      },
+      {
+        "id": "q4",
+        "questionZh": "哪一張圖顯示減數第一次分裂末期？",
+        "questionEn": "Which image shows telophase I?",
+        "correctAnswer": "plant_meiosisI_telophase",
+        "distractorPool": "world2_meiosisI_basic_stages"
+      },
+      {
+        "id": "q5",
+        "questionZh": "哪一張圖顯示減數第一次分裂細胞質分裂？",
+        "questionEn": "Which image shows cytokinesis I?",
+        "correctAnswer": "plant_meiosisI_cytokinesis",
+        "distractorPool": "world2_meiosisI_basic_stages"
+      }
+    ]
+  },
+  {
+    "id": "w2l2",
+    "titleZh": "辨認減數第二次分裂",
+    "titleEn": "Recognize Meiosis II",
+    "mode": "image-match-set",
+    "questions": [
+      {
+        "id": "q1",
+        "questionZh": "哪一張圖顯示減數第二次分裂前期？",
+        "questionEn": "Which image shows prophase II?",
+        "correctAnswer": "plant_meiosisII_prophase_n2",
+        "distractorPool": "world2_meiosisII_basic_stages"
+      },
+      {
+        "id": "q2",
+        "questionZh": "哪一張圖顯示減數第二次分裂中期？",
+        "questionEn": "Which image shows metaphase II?",
+        "correctAnswer": "plant_meiosisII_metaphase_n2",
+        "distractorPool": "world2_meiosisII_basic_stages"
+      },
+      {
+        "id": "q3",
+        "questionZh": "哪一張圖顯示減數第二次分裂後期？",
+        "questionEn": "Which image shows anaphase II?",
+        "correctAnswer": "plant_meiosisII_anaphase_n2",
+        "distractorPool": "world2_meiosisII_basic_stages"
+      },
+      {
+        "id": "q4",
+        "questionZh": "哪一張圖顯示減數第二次分裂末期？",
+        "questionEn": "Which image shows telophase II?",
+        "correctAnswer": "plant_meiosisII_telophase",
+        "distractorPool": "world2_meiosisII_basic_stages"
+      },
+      {
+        "id": "q5",
+        "questionZh": "哪一張圖顯示減數第二次分裂細胞質分裂？",
+        "questionEn": "Which image shows cytokinesis II?",
+        "correctAnswer": "plant_meiosisII_cytokinesis",
+        "distractorPool": "world2_meiosisII_basic_stages"
+      }
+    ]
+  },
+  {
+    "id": "w2l3",
+    "titleZh": "分辨 I 與 II",
+    "titleEn": "Distinguish I and II",
+    "mode": "image-multi-select-set",
+    "questions": [
+      {
+        "id": "q1",
+        "questionZh": "選出所有顯示減數第一次分裂前期的圖片。",
+        "questionEn": "Select all images showing prophase I.",
+        "choiceStateIds": [
+          "plant_meiosisI_prophase_n2",
+          "plant_meiosisI_prophase_n3",
+          "plant_meiosisI_prophase_n4",
+          "plant_meiosisII_prophase_n2",
+          "plant_meiosisII_prophase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_meiosisI_prophase_n2",
+          "plant_meiosisI_prophase_n3",
+          "plant_meiosisI_prophase_n4"
+        ]
+      },
+      {
+        "id": "q2",
+        "questionZh": "選出所有顯示減數第二次分裂前期的圖片。",
+        "questionEn": "Select all images showing prophase II.",
+        "choiceStateIds": [
+          "plant_meiosisII_prophase_n2",
+          "plant_meiosisII_prophase_n3",
+          "plant_meiosisII_prophase_n4",
+          "plant_meiosisI_prophase_n2",
+          "plant_meiosisI_prophase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_meiosisII_prophase_n2",
+          "plant_meiosisII_prophase_n3",
+          "plant_meiosisII_prophase_n4"
+        ]
+      },
+      {
+        "id": "q3",
+        "questionZh": "選出所有顯示減數第一次分裂中期的圖片。",
+        "questionEn": "Select all images showing metaphase I.",
+        "choiceStateIds": [
+          "plant_meiosisI_metaphase_n2",
+          "plant_meiosisI_metaphase_n3",
+          "plant_meiosisI_metaphase_n4",
+          "plant_meiosisII_metaphase_n2",
+          "plant_meiosisII_metaphase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_meiosisI_metaphase_n2",
+          "plant_meiosisI_metaphase_n3",
+          "plant_meiosisI_metaphase_n4"
+        ]
+      },
+      {
+        "id": "q4",
+        "questionZh": "選出所有顯示減數第二次分裂中期的圖片。",
+        "questionEn": "Select all images showing metaphase II.",
+        "choiceStateIds": [
+          "plant_meiosisII_metaphase_n2",
+          "plant_meiosisII_metaphase_n3",
+          "plant_meiosisII_metaphase_n4",
+          "plant_meiosisI_metaphase_n2",
+          "plant_meiosisI_metaphase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_meiosisII_metaphase_n2",
+          "plant_meiosisII_metaphase_n3",
+          "plant_meiosisII_metaphase_n4"
+        ]
+      },
+      {
+        "id": "q5",
+        "questionZh": "選出所有顯示減數第一次分裂後期的圖片。",
+        "questionEn": "Select all images showing anaphase I.",
+        "choiceStateIds": [
+          "plant_meiosisI_anaphase_n2",
+          "plant_meiosisI_anaphase_n3",
+          "plant_meiosisI_anaphase_n4",
+          "plant_meiosisII_anaphase_n2",
+          "plant_meiosisII_anaphase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_meiosisI_anaphase_n2",
+          "plant_meiosisI_anaphase_n3",
+          "plant_meiosisI_anaphase_n4"
+        ]
+      },
+      {
+        "id": "q6",
+        "questionZh": "選出所有顯示減數第二次分裂後期的圖片。",
+        "questionEn": "Select all images showing anaphase II.",
+        "choiceStateIds": [
+          "plant_meiosisII_anaphase_n2",
+          "plant_meiosisII_anaphase_n3",
+          "plant_meiosisII_anaphase_n4",
+          "plant_meiosisI_anaphase_n2",
+          "plant_meiosisI_anaphase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_meiosisII_anaphase_n2",
+          "plant_meiosisII_anaphase_n3",
+          "plant_meiosisII_anaphase_n4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w2l4",
+    "titleZh": "排列減數分裂主要次序",
+    "titleEn": "Sort the Main Meiosis Sequence",
+    "mode": "sequence-set",
+    "questionZh": "請按正確次序點選下列階段。",
+    "questionEn": "Click the stages in the correct order.",
+    "sequenceVariants": [
+      [
+        "plant_meiosisI_prophase_n2",
+        "plant_meiosisI_metaphase_n2",
+        "plant_meiosisI_anaphase_n2",
+        "plant_meiosisII_prophase_n2",
+        "plant_meiosisII_metaphase_n2",
+        "plant_meiosisII_anaphase_n2"
+      ],
+      [
+        "plant_meiosisI_prophase_n3",
+        "plant_meiosisI_metaphase_n3",
+        "plant_meiosisI_anaphase_n3",
+        "plant_meiosisII_prophase_n3",
+        "plant_meiosisII_metaphase_n3",
+        "plant_meiosisII_anaphase_n3"
+      ],
+      [
+        "plant_meiosisI_prophase_n4",
+        "plant_meiosisI_metaphase_n4",
+        "plant_meiosisI_anaphase_n4",
+        "plant_meiosisII_prophase_n4",
+        "plant_meiosisII_metaphase_n4",
+        "plant_meiosisII_anaphase_n4"
+      ]
+    ],
+    "miniSequences": [
+      [
+        "plant_meiosisI_prophase_n2",
+        "plant_meiosisI_metaphase_n2",
+        "plant_meiosisI_anaphase_n2"
+      ],
+      [
+        "plant_meiosisI_prophase_n3",
+        "plant_meiosisI_metaphase_n3",
+        "plant_meiosisI_anaphase_n3"
+      ],
+      [
+        "plant_meiosisI_prophase_n4",
+        "plant_meiosisI_metaphase_n4",
+        "plant_meiosisI_anaphase_n4"
+      ],
+      [
+        "plant_meiosisII_prophase_n2",
+        "plant_meiosisII_metaphase_n2",
+        "plant_meiosisII_anaphase_n2"
+      ],
+      [
+        "plant_meiosisII_prophase_n3",
+        "plant_meiosisII_metaphase_n3",
+        "plant_meiosisII_anaphase_n3"
+      ],
+      [
+        "plant_meiosisII_prophase_n4",
+        "plant_meiosisII_metaphase_n4",
+        "plant_meiosisII_anaphase_n4"
+      ],
+      [
+        "plant_meiosisI_metaphase_n2",
+        "plant_meiosisI_anaphase_n2",
+        "plant_meiosisII_prophase_n2"
+      ],
+      [
+        "plant_meiosisI_metaphase_n3",
+        "plant_meiosisI_anaphase_n3",
+        "plant_meiosisII_prophase_n3"
+      ],
+      [
+        "plant_meiosisI_metaphase_n4",
+        "plant_meiosisI_anaphase_n4",
+        "plant_meiosisII_prophase_n4"
+      ],
+      [
+        "plant_meiosisI_anaphase_n2",
+        "plant_meiosisII_prophase_n2",
+        "plant_meiosisII_metaphase_n2"
+      ],
+      [
+        "plant_meiosisI_anaphase_n3",
+        "plant_meiosisII_prophase_n3",
+        "plant_meiosisII_metaphase_n3"
+      ],
+      [
+        "plant_meiosisI_anaphase_n4",
+        "plant_meiosisII_prophase_n4",
+        "plant_meiosisII_metaphase_n4"
+      ]
+    ],
+    "miniSequenceCount": 3
+  },
+  {
+    "id": "w2l5",
+    "titleZh": "下一步是甚麼？",
+    "titleEn": "What Comes Next?",
+    "mode": "next-step-generated-set",
+    "promptPool": "world2_next_step_prompt_pool",
+    "choicePool": "world2_next_step_choice_pool",
+    "questionCount": 6
+  },
+  {
+    "id": "w2l6",
+    "titleZh": "綜合判讀",
+    "titleEn": "Interpretation Practice",
+    "mode": "generated-interpretation",
+    "promptPool": "world2_interpretation_prompt_pool",
+    "questionCount": 6
+  },
+  {
+    "id": "w2l7",
+    "titleZh": "卡牌對戰 I：有絲分裂配對",
+    "titleEn": "Card Battle I: Mitosis Matching",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l8",
+    "titleZh": "卡牌對戰 II：減數分裂配對",
+    "titleEn": "Card Battle II: Meiosis Matching",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l9",
+    "titleZh": "卡牌對戰 III：綜合名稱配對",
+    "titleEn": "Card Battle III: Mixed Name Matching",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l10",
+    "titleZh": "卡牌對戰 IV：綜合描述配對",
+    "titleEn": "Card Battle IV: Mixed Description Matching",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l11",
+    "titleZh": "卡牌對戰 V：名稱配對進階",
+    "titleEn": "Card Battle V: Name Matching Advanced",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l12",
+    "titleZh": "卡牌對戰 VI：描述配對進階",
+    "titleEn": "Card Battle VI: Description Matching Advanced",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l13",
+    "titleZh": "卡牌對戰 VII：無提示名稱配對",
+    "titleEn": "Card Battle VII: Name Matching Without Hints",
+    "mode": "card-battle"
+  },
+  {
+    "id": "w2l14",
+    "titleZh": "卡牌對戰 VIII：無提示描述配對",
+    "titleEn": "Card Battle VIII: Description Matching Without Hints",
+    "mode": "card-battle"
+  }
+]

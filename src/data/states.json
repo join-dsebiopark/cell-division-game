@@ -1,0 +1,722 @@
+[
+  {
+    "id": "plant_interphase",
+    "imageId": "plant_i",
+    "cellType": "plant",
+    "stage": "interphase",
+    "divisionType": "shared",
+    "nBase": null,
+    "zhLabel": "間期",
+    "enLabel": "Interphase"
+  },
+  {
+    "id": "plant_telophase",
+    "imageId": "plant_t",
+    "cellType": "plant",
+    "stage": "telophase",
+    "divisionType": "shared",
+    "nBase": null,
+    "zhLabel": "末期",
+    "enLabel": "Telophase"
+  },
+  {
+    "id": "plant_cytokinesis",
+    "imageId": "plant_c",
+    "cellType": "plant",
+    "stage": "cytokinesis",
+    "divisionType": "shared",
+    "nBase": null,
+    "zhLabel": "細胞質分裂",
+    "enLabel": "Cytokinesis"
+  },
+  {
+    "id": "plant_mitosis_telophase",
+    "imageId": "plant_t",
+    "cellType": "plant",
+    "stage": "telophase",
+    "divisionType": "mitosis",
+    "nBase": null,
+    "zhLabel": "有絲分裂末期",
+    "enLabel": "Mitotic Telophase"
+  },
+  {
+    "id": "plant_mitosis_cytokinesis",
+    "imageId": "plant_c",
+    "cellType": "plant",
+    "stage": "cytokinesis",
+    "divisionType": "mitosis",
+    "nBase": null,
+    "zhLabel": "有絲分裂細胞質分裂",
+    "enLabel": "Mitotic Cytokinesis"
+  },
+  {
+    "id": "plant_meiosisI_telophase",
+    "imageId": "plant_t",
+    "cellType": "plant",
+    "stage": "telophase I",
+    "divisionType": "meiosisI",
+    "nBase": null,
+    "zhLabel": "減數第一次分裂末期",
+    "enLabel": "Telophase I"
+  },
+  {
+    "id": "plant_meiosisI_cytokinesis",
+    "imageId": "plant_c",
+    "cellType": "plant",
+    "stage": "cytokinesis I",
+    "divisionType": "meiosisI",
+    "nBase": null,
+    "zhLabel": "減數第一次分裂細胞質分裂",
+    "enLabel": "Cytokinesis I"
+  },
+  {
+    "id": "plant_meiosisII_telophase",
+    "imageId": "plant_t",
+    "cellType": "plant",
+    "stage": "telophase II",
+    "divisionType": "meiosisII",
+    "nBase": null,
+    "zhLabel": "減數第二次分裂末期",
+    "enLabel": "Telophase II"
+  },
+  {
+    "id": "plant_meiosisII_cytokinesis",
+    "imageId": "plant_c",
+    "cellType": "plant",
+    "stage": "cytokinesis II",
+    "divisionType": "meiosisII",
+    "nBase": null,
+    "zhLabel": "減數第二次分裂細胞質分裂",
+    "enLabel": "Cytokinesis II"
+  },
+  {
+    "id": "plant_mitosis_prophase_n2",
+    "imageId": "plant_n2_p0",
+    "cellType": "plant",
+    "stage": "prophase",
+    "divisionType": "mitosis",
+    "nBase": 2,
+    "zhLabel": "前期",
+    "enLabel": "Prophase"
+  },
+  {
+    "id": "plant_mitosis_metaphase_n2",
+    "imageId": "plant_n2_m0",
+    "cellType": "plant",
+    "stage": "metaphase",
+    "divisionType": "mitosis",
+    "nBase": 2,
+    "zhLabel": "中期",
+    "enLabel": "Metaphase"
+  },
+  {
+    "id": "plant_mitosis_anaphase_n2",
+    "imageId": "plant_n2_a0",
+    "cellType": "plant",
+    "stage": "anaphase",
+    "divisionType": "mitosis",
+    "nBase": 2,
+    "zhLabel": "後期",
+    "enLabel": "Anaphase"
+  },
+  {
+    "id": "plant_mitosis_prophase_n3",
+    "imageId": "plant_n3_p0",
+    "cellType": "plant",
+    "stage": "prophase",
+    "divisionType": "mitosis",
+    "nBase": 3,
+    "zhLabel": "前期",
+    "enLabel": "Prophase"
+  },
+  {
+    "id": "plant_mitosis_metaphase_n3",
+    "imageId": "plant_n3_m0",
+    "cellType": "plant",
+    "stage": "metaphase",
+    "divisionType": "mitosis",
+    "nBase": 3,
+    "zhLabel": "中期",
+    "enLabel": "Metaphase"
+  },
+  {
+    "id": "plant_mitosis_anaphase_n3",
+    "imageId": "plant_n3_a0",
+    "cellType": "plant",
+    "stage": "anaphase",
+    "divisionType": "mitosis",
+    "nBase": 3,
+    "zhLabel": "後期",
+    "enLabel": "Anaphase"
+  },
+  {
+    "id": "plant_mitosis_prophase_n4",
+    "imageId": "plant_n4_p0",
+    "cellType": "plant",
+    "stage": "prophase",
+    "divisionType": "mitosis",
+    "nBase": 4,
+    "zhLabel": "前期",
+    "enLabel": "Prophase"
+  },
+  {
+    "id": "plant_mitosis_metaphase_n4",
+    "imageId": "plant_n4_m0",
+    "cellType": "plant",
+    "stage": "metaphase",
+    "divisionType": "mitosis",
+    "nBase": 4,
+    "zhLabel": "中期",
+    "enLabel": "Metaphase"
+  },
+  {
+    "id": "plant_mitosis_anaphase_n4",
+    "imageId": "plant_n4_a0",
+    "cellType": "plant",
+    "stage": "anaphase",
+    "divisionType": "mitosis",
+    "nBase": 4,
+    "zhLabel": "後期",
+    "enLabel": "Anaphase"
+  },
+  {
+    "id": "plant_meiosisI_prophase_n2",
+    "imageId": "plant_n2_p1",
+    "cellType": "plant",
+    "stage": "prophase I",
+    "divisionType": "meiosisI",
+    "nBase": 2,
+    "zhLabel": "減數第一次分裂前期",
+    "enLabel": "Prophase I"
+  },
+  {
+    "id": "plant_meiosisI_metaphase_n2",
+    "imageId": "plant_n2_m1",
+    "cellType": "plant",
+    "stage": "metaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 2,
+    "zhLabel": "減數第一次分裂中期",
+    "enLabel": "Metaphase I"
+  },
+  {
+    "id": "plant_meiosisI_anaphase_n2",
+    "imageId": "plant_n2_a1",
+    "cellType": "plant",
+    "stage": "anaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 2,
+    "zhLabel": "減數第一次分裂後期",
+    "enLabel": "Anaphase I"
+  },
+  {
+    "id": "plant_meiosisI_prophase_n3",
+    "imageId": "plant_n3_p1",
+    "cellType": "plant",
+    "stage": "prophase I",
+    "divisionType": "meiosisI",
+    "nBase": 3,
+    "zhLabel": "減數第一次分裂前期",
+    "enLabel": "Prophase I"
+  },
+  {
+    "id": "plant_meiosisI_metaphase_n3",
+    "imageId": "plant_n3_m1",
+    "cellType": "plant",
+    "stage": "metaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 3,
+    "zhLabel": "減數第一次分裂中期",
+    "enLabel": "Metaphase I"
+  },
+  {
+    "id": "plant_meiosisI_anaphase_n3",
+    "imageId": "plant_n3_a1",
+    "cellType": "plant",
+    "stage": "anaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 3,
+    "zhLabel": "減數第一次分裂後期",
+    "enLabel": "Anaphase I"
+  },
+  {
+    "id": "plant_meiosisI_prophase_n4",
+    "imageId": "plant_n4_p1",
+    "cellType": "plant",
+    "stage": "prophase I",
+    "divisionType": "meiosisI",
+    "nBase": 4,
+    "zhLabel": "減數第一次分裂前期",
+    "enLabel": "Prophase I"
+  },
+  {
+    "id": "plant_meiosisI_metaphase_n4",
+    "imageId": "plant_n4_m1",
+    "cellType": "plant",
+    "stage": "metaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 4,
+    "zhLabel": "減數第一次分裂中期",
+    "enLabel": "Metaphase I"
+  },
+  {
+    "id": "plant_meiosisI_anaphase_n4",
+    "imageId": "plant_n4_a1",
+    "cellType": "plant",
+    "stage": "anaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 4,
+    "zhLabel": "減數第一次分裂後期",
+    "enLabel": "Anaphase I"
+  },
+  {
+    "id": "plant_meiosisII_prophase_n2",
+    "imageId": "plant_n2_p2",
+    "cellType": "plant",
+    "stage": "prophase II",
+    "divisionType": "meiosisII",
+    "nBase": 2,
+    "zhLabel": "減數第二次分裂前期",
+    "enLabel": "Prophase II"
+  },
+  {
+    "id": "plant_meiosisII_metaphase_n2",
+    "imageId": "plant_n2_m2",
+    "cellType": "plant",
+    "stage": "metaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 2,
+    "zhLabel": "減數第二次分裂中期",
+    "enLabel": "Metaphase II"
+  },
+  {
+    "id": "plant_meiosisII_anaphase_n2",
+    "imageId": "plant_n2_a2",
+    "cellType": "plant",
+    "stage": "anaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 2,
+    "zhLabel": "減數第二次分裂後期",
+    "enLabel": "Anaphase II"
+  },
+  {
+    "id": "plant_meiosisII_prophase_n3",
+    "imageId": "plant_n3_p2",
+    "cellType": "plant",
+    "stage": "prophase II",
+    "divisionType": "meiosisII",
+    "nBase": 3,
+    "zhLabel": "減數第二次分裂前期",
+    "enLabel": "Prophase II"
+  },
+  {
+    "id": "plant_meiosisII_metaphase_n3",
+    "imageId": "plant_n3_m2",
+    "cellType": "plant",
+    "stage": "metaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 3,
+    "zhLabel": "減數第二次分裂中期",
+    "enLabel": "Metaphase II"
+  },
+  {
+    "id": "plant_meiosisII_anaphase_n3",
+    "imageId": "plant_n3_a2",
+    "cellType": "plant",
+    "stage": "anaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 3,
+    "zhLabel": "減數第二次分裂後期",
+    "enLabel": "Anaphase II"
+  },
+  {
+    "id": "plant_meiosisII_prophase_n4",
+    "imageId": "plant_n4_p2",
+    "cellType": "plant",
+    "stage": "prophase II",
+    "divisionType": "meiosisII",
+    "nBase": 4,
+    "zhLabel": "減數第二次分裂前期",
+    "enLabel": "Prophase II"
+  },
+  {
+    "id": "plant_meiosisII_metaphase_n4",
+    "imageId": "plant_n4_m2",
+    "cellType": "plant",
+    "stage": "metaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 4,
+    "zhLabel": "減數第二次分裂中期",
+    "enLabel": "Metaphase II"
+  },
+  {
+    "id": "plant_meiosisII_anaphase_n4",
+    "imageId": "plant_n4_a2",
+    "cellType": "plant",
+    "stage": "anaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 4,
+    "zhLabel": "減數第二次分裂後期",
+    "enLabel": "Anaphase II"
+  },
+  {
+    "id": "animal_interphase",
+    "imageId": "animal_i",
+    "cellType": "animal",
+    "stage": "interphase",
+    "divisionType": "shared",
+    "nBase": null,
+    "zhLabel": "間期",
+    "enLabel": "Interphase"
+  },
+  {
+    "id": "animal_telophase",
+    "imageId": "animal_t",
+    "cellType": "animal",
+    "stage": "telophase",
+    "divisionType": "shared",
+    "nBase": null,
+    "zhLabel": "末期",
+    "enLabel": "Telophase"
+  },
+  {
+    "id": "animal_cytokinesis",
+    "imageId": "animal_c",
+    "cellType": "animal",
+    "stage": "cytokinesis",
+    "divisionType": "shared",
+    "nBase": null,
+    "zhLabel": "細胞質分裂",
+    "enLabel": "Cytokinesis"
+  },
+  {
+    "id": "animal_mitosis_telophase",
+    "imageId": "animal_t",
+    "cellType": "animal",
+    "stage": "telophase",
+    "divisionType": "mitosis",
+    "nBase": null,
+    "zhLabel": "有絲分裂末期",
+    "enLabel": "Mitotic Telophase"
+  },
+  {
+    "id": "animal_mitosis_cytokinesis",
+    "imageId": "animal_c",
+    "cellType": "animal",
+    "stage": "cytokinesis",
+    "divisionType": "mitosis",
+    "nBase": null,
+    "zhLabel": "有絲分裂細胞質分裂",
+    "enLabel": "Mitotic Cytokinesis"
+  },
+  {
+    "id": "animal_meiosisI_telophase",
+    "imageId": "animal_t",
+    "cellType": "animal",
+    "stage": "telophase I",
+    "divisionType": "meiosisI",
+    "nBase": null,
+    "zhLabel": "減數第一次分裂末期",
+    "enLabel": "Telophase I"
+  },
+  {
+    "id": "animal_meiosisI_cytokinesis",
+    "imageId": "animal_c",
+    "cellType": "animal",
+    "stage": "cytokinesis I",
+    "divisionType": "meiosisI",
+    "nBase": null,
+    "zhLabel": "減數第一次分裂細胞質分裂",
+    "enLabel": "Cytokinesis I"
+  },
+  {
+    "id": "animal_meiosisII_telophase",
+    "imageId": "animal_t",
+    "cellType": "animal",
+    "stage": "telophase II",
+    "divisionType": "meiosisII",
+    "nBase": null,
+    "zhLabel": "減數第二次分裂末期",
+    "enLabel": "Telophase II"
+  },
+  {
+    "id": "animal_meiosisII_cytokinesis",
+    "imageId": "animal_c",
+    "cellType": "animal",
+    "stage": "cytokinesis II",
+    "divisionType": "meiosisII",
+    "nBase": null,
+    "zhLabel": "減數第二次分裂細胞質分裂",
+    "enLabel": "Cytokinesis II"
+  },
+  {
+    "id": "animal_mitosis_prophase_n2",
+    "imageId": "animal_n2_p0",
+    "cellType": "animal",
+    "stage": "prophase",
+    "divisionType": "mitosis",
+    "nBase": 2,
+    "zhLabel": "前期",
+    "enLabel": "Prophase"
+  },
+  {
+    "id": "animal_mitosis_metaphase_n2",
+    "imageId": "animal_n2_m0",
+    "cellType": "animal",
+    "stage": "metaphase",
+    "divisionType": "mitosis",
+    "nBase": 2,
+    "zhLabel": "中期",
+    "enLabel": "Metaphase"
+  },
+  {
+    "id": "animal_mitosis_anaphase_n2",
+    "imageId": "animal_n2_a0",
+    "cellType": "animal",
+    "stage": "anaphase",
+    "divisionType": "mitosis",
+    "nBase": 2,
+    "zhLabel": "後期",
+    "enLabel": "Anaphase"
+  },
+  {
+    "id": "animal_mitosis_prophase_n3",
+    "imageId": "animal_n3_p0",
+    "cellType": "animal",
+    "stage": "prophase",
+    "divisionType": "mitosis",
+    "nBase": 3,
+    "zhLabel": "前期",
+    "enLabel": "Prophase"
+  },
+  {
+    "id": "animal_mitosis_metaphase_n3",
+    "imageId": "animal_n3_m0",
+    "cellType": "animal",
+    "stage": "metaphase",
+    "divisionType": "mitosis",
+    "nBase": 3,
+    "zhLabel": "中期",
+    "enLabel": "Metaphase"
+  },
+  {
+    "id": "animal_mitosis_anaphase_n3",
+    "imageId": "animal_n3_a0",
+    "cellType": "animal",
+    "stage": "anaphase",
+    "divisionType": "mitosis",
+    "nBase": 3,
+    "zhLabel": "後期",
+    "enLabel": "Anaphase"
+  },
+  {
+    "id": "animal_mitosis_prophase_n4",
+    "imageId": "animal_n4_p0",
+    "cellType": "animal",
+    "stage": "prophase",
+    "divisionType": "mitosis",
+    "nBase": 4,
+    "zhLabel": "前期",
+    "enLabel": "Prophase"
+  },
+  {
+    "id": "animal_mitosis_metaphase_n4",
+    "imageId": "animal_n4_m0",
+    "cellType": "animal",
+    "stage": "metaphase",
+    "divisionType": "mitosis",
+    "nBase": 4,
+    "zhLabel": "中期",
+    "enLabel": "Metaphase"
+  },
+  {
+    "id": "animal_mitosis_anaphase_n4",
+    "imageId": "animal_n4_a0",
+    "cellType": "animal",
+    "stage": "anaphase",
+    "divisionType": "mitosis",
+    "nBase": 4,
+    "zhLabel": "後期",
+    "enLabel": "Anaphase"
+  },
+  {
+    "id": "animal_meiosisI_prophase_n2",
+    "imageId": "animal_n2_p1",
+    "cellType": "animal",
+    "stage": "prophase I",
+    "divisionType": "meiosisI",
+    "nBase": 2,
+    "zhLabel": "減數第一次分裂前期",
+    "enLabel": "Prophase I"
+  },
+  {
+    "id": "animal_meiosisI_metaphase_n2",
+    "imageId": "animal_n2_m1",
+    "cellType": "animal",
+    "stage": "metaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 2,
+    "zhLabel": "減數第一次分裂中期",
+    "enLabel": "Metaphase I"
+  },
+  {
+    "id": "animal_meiosisI_anaphase_n2",
+    "imageId": "animal_n2_a1",
+    "cellType": "animal",
+    "stage": "anaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 2,
+    "zhLabel": "減數第一次分裂後期",
+    "enLabel": "Anaphase I"
+  },
+  {
+    "id": "animal_meiosisI_prophase_n3",
+    "imageId": "animal_n3_p1",
+    "cellType": "animal",
+    "stage": "prophase I",
+    "divisionType": "meiosisI",
+    "nBase": 3,
+    "zhLabel": "減數第一次分裂前期",
+    "enLabel": "Prophase I"
+  },
+  {
+    "id": "animal_meiosisI_metaphase_n3",
+    "imageId": "animal_n3_m1",
+    "cellType": "animal",
+    "stage": "metaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 3,
+    "zhLabel": "減數第一次分裂中期",
+    "enLabel": "Metaphase I"
+  },
+  {
+    "id": "animal_meiosisI_anaphase_n3",
+    "imageId": "animal_n3_a1",
+    "cellType": "animal",
+    "stage": "anaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 3,
+    "zhLabel": "減數第一次分裂後期",
+    "enLabel": "Anaphase I"
+  },
+  {
+    "id": "animal_meiosisI_prophase_n4",
+    "imageId": "animal_n4_p1",
+    "cellType": "animal",
+    "stage": "prophase I",
+    "divisionType": "meiosisI",
+    "nBase": 4,
+    "zhLabel": "減數第一次分裂前期",
+    "enLabel": "Prophase I"
+  },
+  {
+    "id": "animal_meiosisI_metaphase_n4",
+    "imageId": "animal_n4_m1",
+    "cellType": "animal",
+    "stage": "metaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 4,
+    "zhLabel": "減數第一次分裂中期",
+    "enLabel": "Metaphase I"
+  },
+  {
+    "id": "animal_meiosisI_anaphase_n4",
+    "imageId": "animal_n4_a1",
+    "cellType": "animal",
+    "stage": "anaphase I",
+    "divisionType": "meiosisI",
+    "nBase": 4,
+    "zhLabel": "減數第一次分裂後期",
+    "enLabel": "Anaphase I"
+  },
+  {
+    "id": "animal_meiosisII_prophase_n2",
+    "imageId": "animal_n2_p2",
+    "cellType": "animal",
+    "stage": "prophase II",
+    "divisionType": "meiosisII",
+    "nBase": 2,
+    "zhLabel": "減數第二次分裂前期",
+    "enLabel": "Prophase II"
+  },
+  {
+    "id": "animal_meiosisII_metaphase_n2",
+    "imageId": "animal_n2_m2",
+    "cellType": "animal",
+    "stage": "metaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 2,
+    "zhLabel": "減數第二次分裂中期",
+    "enLabel": "Metaphase II"
+  },
+  {
+    "id": "animal_meiosisII_anaphase_n2",
+    "imageId": "animal_n2_a2",
+    "cellType": "animal",
+    "stage": "anaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 2,
+    "zhLabel": "減數第二次分裂後期",
+    "enLabel": "Anaphase II"
+  },
+  {
+    "id": "animal_meiosisII_prophase_n3",
+    "imageId": "animal_n3_p2",
+    "cellType": "animal",
+    "stage": "prophase II",
+    "divisionType": "meiosisII",
+    "nBase": 3,
+    "zhLabel": "減數第二次分裂前期",
+    "enLabel": "Prophase II"
+  },
+  {
+    "id": "animal_meiosisII_metaphase_n3",
+    "imageId": "animal_n3_m2",
+    "cellType": "animal",
+    "stage": "metaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 3,
+    "zhLabel": "減數第二次分裂中期",
+    "enLabel": "Metaphase II"
+  },
+  {
+    "id": "animal_meiosisII_anaphase_n3",
+    "imageId": "animal_n3_a2",
+    "cellType": "animal",
+    "stage": "anaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 3,
+    "zhLabel": "減數第二次分裂後期",
+    "enLabel": "Anaphase II"
+  },
+  {
+    "id": "animal_meiosisII_prophase_n4",
+    "imageId": "animal_n4_p2",
+    "cellType": "animal",
+    "stage": "prophase II",
+    "divisionType": "meiosisII",
+    "nBase": 4,
+    "zhLabel": "減數第二次分裂前期",
+    "enLabel": "Prophase II"
+  },
+  {
+    "id": "animal_meiosisII_metaphase_n4",
+    "imageId": "animal_n4_m2",
+    "cellType": "animal",
+    "stage": "metaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 4,
+    "zhLabel": "減數第二次分裂中期",
+    "enLabel": "Metaphase II"
+  },
+  {
+    "id": "animal_meiosisII_anaphase_n4",
+    "imageId": "animal_n4_a2",
+    "cellType": "animal",
+    "stage": "anaphase II",
+    "divisionType": "meiosisII",
+    "nBase": 4,
+    "zhLabel": "減數第二次分裂後期",
+    "enLabel": "Anaphase II"
+  }
+]

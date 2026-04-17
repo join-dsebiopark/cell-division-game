@@ -1,0 +1,149 @@
+[
+  {
+    "id": "w1l1",
+    "titleZh": "辨認基本階段",
+    "titleEn": "Recognize Basic Stages",
+    "mode": "image-match-set",
+    "questions": [
+      {
+        "id": "q1",
+        "questionZh": "哪一張圖顯示間期？",
+        "questionEn": "Which image shows interphase?",
+        "correctAnswer": "plant_interphase",
+        "distractorPool": "world1_basic_stages"
+      },
+      {
+        "id": "q2",
+        "questionZh": "哪一張圖顯示前期？",
+        "questionEn": "Which image shows prophase?",
+        "correctAnswer": "plant_mitosis_prophase_n2",
+        "distractorPool": "world1_basic_stages"
+      },
+      {
+        "id": "q3",
+        "questionZh": "哪一張圖顯示中期？",
+        "questionEn": "Which image shows metaphase?",
+        "correctAnswer": "plant_mitosis_metaphase_n2",
+        "distractorPool": "world1_basic_stages"
+      },
+      {
+        "id": "q4",
+        "questionZh": "哪一張圖顯示後期？",
+        "questionEn": "Which image shows anaphase?",
+        "correctAnswer": "plant_mitosis_anaphase_n2",
+        "distractorPool": "world1_basic_stages"
+      },
+      {
+        "id": "q5",
+        "questionZh": "哪一張圖顯示末期？",
+        "questionEn": "Which image shows telophase?",
+        "correctAnswer": "plant_telophase",
+        "distractorPool": "world1_basic_stages"
+      },
+      {
+        "id": "q6",
+        "questionZh": "哪一張圖顯示細胞質分裂？",
+        "questionEn": "Which image shows cytokinesis?",
+        "correctAnswer": "plant_cytokinesis",
+        "distractorPool": "world1_basic_stages"
+      }
+    ]
+  },
+  {
+    "id": "w1l2",
+    "titleZh": "跨 n 辨認同一階段",
+    "titleEn": "Recognize the Same Stage Across n",
+    "mode": "image-multi-select-set",
+    "questions": [
+      {
+        "id": "q1",
+        "questionZh": "選出所有顯示前期的圖片。",
+        "questionEn": "Select all images showing prophase.",
+        "choiceStateIds": [
+          "plant_mitosis_prophase_n2",
+          "plant_mitosis_prophase_n3",
+          "plant_mitosis_prophase_n4",
+          "plant_mitosis_metaphase_n2",
+          "plant_mitosis_anaphase_n3",
+          "plant_interphase"
+        ],
+        "correctAnswers": [
+          "plant_mitosis_prophase_n2",
+          "plant_mitosis_prophase_n3",
+          "plant_mitosis_prophase_n4"
+        ]
+      },
+      {
+        "id": "q2",
+        "questionZh": "選出所有顯示中期的圖片。",
+        "questionEn": "Select all images showing metaphase.",
+        "choiceStateIds": [
+          "plant_mitosis_metaphase_n2",
+          "plant_mitosis_metaphase_n3",
+          "plant_mitosis_metaphase_n4",
+          "plant_mitosis_prophase_n2",
+          "plant_mitosis_anaphase_n3",
+          "plant_telophase"
+        ],
+        "correctAnswers": [
+          "plant_mitosis_metaphase_n2",
+          "plant_mitosis_metaphase_n3",
+          "plant_mitosis_metaphase_n4"
+        ]
+      },
+      {
+        "id": "q3",
+        "questionZh": "選出所有顯示後期的圖片。",
+        "questionEn": "Select all images showing anaphase.",
+        "choiceStateIds": [
+          "plant_mitosis_anaphase_n2",
+          "plant_mitosis_anaphase_n3",
+          "plant_mitosis_anaphase_n4",
+          "plant_mitosis_metaphase_n2",
+          "plant_mitosis_prophase_n3",
+          "plant_cytokinesis"
+        ],
+        "correctAnswers": [
+          "plant_mitosis_anaphase_n2",
+          "plant_mitosis_anaphase_n3",
+          "plant_mitosis_anaphase_n4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w1l3",
+    "titleZh": "排列有絲分裂基本次序",
+    "titleEn": "Sort the Basic Mitosis Sequence",
+    "mode": "sequence-set",
+    "questionZh": "請按正確次序點選下列階段。",
+    "questionEn": "Click the stages in the correct order.",
+    "sequence": [
+      "plant_interphase",
+      "plant_mitosis_prophase_n2",
+      "plant_mitosis_metaphase_n2",
+      "plant_mitosis_anaphase_n2",
+      "plant_telophase",
+      "plant_cytokinesis"
+    ],
+    "miniSequenceCount": 3
+  },
+  {
+    "id": "w1l4",
+    "titleZh": "下一步是甚麼？",
+    "titleEn": "What Comes Next?",
+    "mode": "next-step-generated-set",
+    "questionCount": 5,
+    "promptPool": "world1_next_step_prompt_pool",
+    "choicePool": "world1_next_step_choice_pool"
+  },
+ {
+  "id": "w1l5",
+  "titleZh": "綜合練習",
+  "titleEn": "Mixed Practice",
+  "mode": "practice-generated",
+  "generator": "mixed-practice",
+  "questionCount": 8,
+  "practiceTypes": ["single-select", "multi-select", "next-step"]
+}
+]
